@@ -8,6 +8,15 @@ authors:
     orcid: "https://orcid.org/0009-0003-4755-6356"
     affiliation: "Baku State University, Baku, Azerbaijan"
 date-released: 2026-08-10
+version: v1.0.0
+doi: 10.5281/zenodo.25827031
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25827031
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.25827032
+    description: Version v1.0.0
 license: MIT
 repository-code: "https://github.com/nihatgaribli/soccer-tactical-analysis"
 keywords:
