@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Soccer tactical analysis: Voronoi spatial analytics and an explainable-AI tactical analyst"
+type: software
+authors:
+  - family-names: Garibli
+    given-names: Nihat
+    orcid: "https://orcid.org/0009-0003-4755-6356"
+    affiliation: "Baku State University, Baku, Azerbaijan"
+date-released: 2026-08-10
+license: MIT
+repository-code: "https://github.com/nihatgaribli/soccer-tactical-analysis"
+keywords:
+  - computer-vision
+  - explainable-ai
+  - ibm-granite
+  - llm
+  - python
+  - soccer-analytics
+  - sports-analytics
+  - statsbomb
+  - streamlit
+  - voronoi
