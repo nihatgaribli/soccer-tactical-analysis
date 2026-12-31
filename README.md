@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827031.svg)](https://doi.org/10.5281/zenodo.25827031)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-![Python 3.7+](https://img.shields.io/badge/python-3.7%2B-blue.svg)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Streamlit](https://img.shields.io/badge/streamlit-1.28%2B-red.svg)
 
 An interactive web application for analyzing soccer tracking data using Voronoi diagrams and AI-powered tactical insights.
@@ -151,7 +151,7 @@ limits attacking space...
 
 ## 🛠️ Requirements
 
-- Python 3.7+
+- Python 3.10+
 - pandas >= 1.3.0
 - statsbombpy >= 1.0.0
 - numpy >= 1.21.0
