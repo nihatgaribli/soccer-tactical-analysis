@@ -1,11 +1,11 @@
 # ⚽ Soccer Tactical Analysis
 
-An interactive web application for analyzing soccer tracking data using Voronoi diagrams and AI-powered tactical insights.
-
-![Python](https://img.shields.io/badge/python-3.7+-blue.svg)
-![Streamlit](https://img.shields.io/badge/streamlit-1.28+-red.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827031.svg)](https://doi.org/10.5281/zenodo.25827031)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+![Python 3.7+](https://img.shields.io/badge/python-3.7%2B-blue.svg)
+![Streamlit](https://img.shields.io/badge/streamlit-1.28%2B-red.svg)
+
+An interactive web application for analyzing soccer tracking data using Voronoi diagrams and AI-powered tactical insights.
 
 ## 🎯 Overview
 
